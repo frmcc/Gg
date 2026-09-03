@@ -1,0 +1,13 @@
+{
+  "name": "Sky Team Round Timer",
+  "short_name": "Sky Timer",
+  "description": "A dramatic per-round countdown for the board game Sky Team, with cockpit sound and voice callouts.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#060a12",
+  "theme_color": "#060a12",
+  "icons": [
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}
