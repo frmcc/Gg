@@ -6,7 +6,7 @@ A dramatic, cockpit-styled countdown for each round of the board game **Sky Team
 
 ## What it does
 
-- **Per-round countdown** with a settable length (presets from 0:30 to 5:00, or any custom minutes and seconds, adjustable in 15-second steps from the main screen).
+- **Per-round countdown** that opens at the rulebook's 60 seconds per round, with a settable length (presets from 0:30 to 5:00, or any custom minutes and seconds, adjustable in 15-second steps from the main screen).
 - **Round tracker** for the 7-round descent (configurable), with an altitude readout that steps down 1,000 ft per round until the runway.
 - **Escalating drama**: the ring and status shift from cyan to amber at 30 seconds and red at 10, the artificial horizon banks harder as time runs out, and the screen pulses red on final approach.
 - **Sound, all synthesized in the browser** (no audio files): a soft tick each second, cabin chimes at one minute and thirty seconds, a rising countdown for the last ten seconds, a low engine ambience that rises with the pressure, and a GPWS-style "whoop whoop, pull up" alarm when time runs out.
